@@ -17,11 +17,21 @@ jobs:
         with:
           gradle-version: "8.8"
       - name: Build
-        working-directory: bacchetta-magica
-        run: gradle build --no-daemon
+        run: |
+          echo "File nel repository:"
+          find . -not -path './.git/*' -type f | head -n 60
+          FILE=$(find . -name settings.gradle -not -path './.git/*' | head -n 1)
+          if [ -z "$FILE" ]; then
+            echo "ERRORE: settings.gradle non è stato caricato nel repository"
+            exit 1
+          fi
+          cd "$(dirname "$FILE")"
+          echo "Progetto trovato in: $(pwd)"
+          gradle build --no-daemon
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cp build/libs/*.jar "$GITHUB_WORKSPACE/out/"
+          rm -f "$GITHUB_WORKSPACE/out/"*-sources.jar
       - uses: actions/upload-artifact@v4
         with:
           name: bacchetta-magica-jar
-          path: |
-            bacchetta-magica/build/libs/*.jar
-            !bacchetta-magica/build/libs/*-sources.jar
+          path: out/*.jar
