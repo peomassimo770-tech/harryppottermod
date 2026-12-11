@@ -1,0 +1,14 @@
+{
+  "item.bacchetta.wand": "Bacchetta Magica",
+  "entity.bacchetta.spell": "Incantesimo",
+  "spell.bacchetta.exarmo": "Exarmo (Disarmo)",
+  "spell.bacchetta.torpor": "Torpor (Stordimento)",
+  "spell.bacchetta.ascendo": "Ascendo (Levitazione)",
+  "spell.bacchetta.ignivo": "Ignivo (Fuoco)",
+  "spell.bacchetta.fulmen": "Fulmen (Fulmine)",
+  "spell.bacchetta.lumen": "Lumen (Luce)",
+  "spell.bacchetta.egida": "Egida (Scudo)",
+  "message.bacchetta.selected": "Incantesimo: %s",
+  "tooltip.bacchetta.spell": "Incantesimo: %s",
+  "tooltip.bacchetta.help": "Shift + click destro per cambiare"
+}

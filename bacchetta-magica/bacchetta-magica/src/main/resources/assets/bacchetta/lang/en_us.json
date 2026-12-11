@@ -1,0 +1,14 @@
+{
+  "item.bacchetta.wand": "Magic Wand",
+  "entity.bacchetta.spell": "Spell",
+  "spell.bacchetta.exarmo": "Exarmo (Disarm)",
+  "spell.bacchetta.torpor": "Torpor (Stun)",
+  "spell.bacchetta.ascendo": "Ascendo (Levitation)",
+  "spell.bacchetta.ignivo": "Ignivo (Fire)",
+  "spell.bacchetta.fulmen": "Fulmen (Lightning)",
+  "spell.bacchetta.lumen": "Lumen (Light)",
+  "spell.bacchetta.egida": "Egida (Shield)",
+  "message.bacchetta.selected": "Spell: %s",
+  "tooltip.bacchetta.spell": "Spell: %s",
+  "tooltip.bacchetta.help": "Shift + right click to switch"
+}
