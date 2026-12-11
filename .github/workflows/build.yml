@@ -17,10 +17,11 @@ jobs:
         with:
           gradle-version: "8.8"
       - name: Build
+        working-directory: bacchetta-magica
         run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: bacchetta-magica-jar
           path: |
-            build/libs/*.jar
-            !build/libs/*-sources.jar
+            bacchetta-magica/build/libs/*.jar
+            !bacchetta-magica/build/libs/*-sources.jar
